@@ -1,0 +1,16 @@
+{
+  "name": "api-productos",
+  "version": "1.0.0",
+  "description": "API REST para gestión de tienda de productos de limpieza",
+  "main": "cleaning_store_api.js",
+  "scripts": {
+    "test": "jest --passWithNoTests"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "supertest": "^7.1.4"
+  }
+}

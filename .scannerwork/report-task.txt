@@ -1,0 +1,6 @@
+projectKey=TiendaLimpieza
+serverUrl=http://localhost:9000
+serverVersion=25.10.0.114319
+dashboardUrl=http://localhost:9000/dashboard?id=TiendaLimpieza
+ceTaskId=fe34afb8-e803-42e8-bea4-b9314bc8795f
+ceTaskUrl=http://localhost:9000/api/ce/task?id=fe34afb8-e803-42e8-bea4-b9314bc8795f
